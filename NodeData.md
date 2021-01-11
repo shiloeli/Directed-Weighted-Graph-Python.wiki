@@ -1,10 +1,19 @@
-This class represent a directed weighted graph<br>
-That possible different actions on the graph, node, and edge<br>
-Vertices - contains all the nodes in the graph using a dictionary.<br>
-neighborsOut - Dictionary that contains a dictionary of key (the key of the destination node) and a value that represents the weight of the edge by the key of the source node.<br>
-neighborsIn -Dictionary that contains a dictionary of key (the key of the source node) and a value that represents the weight of the edge by the key of the destination node.<br>
-MC- represents the number of changes made to the graph (adding a vertex and more ..).<br>
-edgeSize- Contains the number of edges in the graph<br>
+this class nodeData represents the set of operations applicable on a node (vertex) in a (directional) weighted graph.<br>
+The node in the graph consists of five things:<br>
+key - Unique ID of the node in graph<br>
+info- Contains some characteristics of the node such as color and more .., In this project, it stores the parent node<br>
+tag-Temporal data which can be used by algorithms<br>
+location- location of this node<br>
+weight- Weight of the node<br>
 
 ### Methods:<br>
-**
+**setKey** - defines a unique ID for node<br>
+**getKey** - return a unique ID of node<br>
+**setInfo** - defines an attribute for node<br>
+**getInfo** - return an attribute of node<br>
+**setTag** - defines temporary data for node<br>
+**getTag** - return temporary data of node<br>
+**setLocation** - defines the location of a node<br>
+**getLocation** - return the location of a node<br>
+**setWeight** - defines weight for node<br>
+**getWeight** - return weight for node<br>
