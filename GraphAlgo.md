@@ -13,13 +13,13 @@
 
 ## Methods:
 
-** __init__():**
+**__init__():**
 Graph builder.
 
 **get_graph():**
 the directed graph on which the algorithm works on.
 
-load_from_json():
+**load_from_json():**
 This method load a graph to this graph.
 if the file was successfully loaded - the underlying graph
 of this class will be changed (to the loaded one), in case the
@@ -29,7 +29,7 @@ save_to_json():
 Saves this weighted (directed) graph to the given
 file name - in JSON format.
 
-shortest_path():
+**shortest_path():**
 Returns the shortest path from node id1 to node id2 using Dijkstra's Algorithm - as an ordered List of nodes:
 src--> n1-->n2-->...dest.
 By pass the shortest path from the end to the beginning.
@@ -39,7 +39,7 @@ vertex until it arrives node that its info value is -1 which we set as the end o
 We will then create a list that will contain the weight of the destination node (id2) and the list of vertices
 of the shortest route created.
 
-connected_component():
+**connected_component():**
 This method gets a vertex Finds the Strongly Connected Component (SCC) that node id1 is a part of.
 If the node does not exist in the graph another blank list will be returned
 A list will be returned that will contain the nodes keys that are part of the bindings component.
@@ -58,7 +58,7 @@ in the neiIn list.
 Once these 2 lists are complete we will create a list that will contain the vertices that belong
 to neiIn and also neiOut which will return to us the Strongly Connected Component.
 
-connected_components():
+**connected_components():**
 Finds all the Strongly Connected Component(SCC) in the graph.
 If there are no binding elements in the graph, [[]]] will return a list of empty lists.
 In the method we put all the keys in the graph in the allV list.
@@ -68,7 +68,7 @@ And the vertices component bindings we got from the method we will remove from t
 We will do this as long as our list of vertices is not empty.
 And finally we return the allComponents list that contains all the existing binding elements in the graph.
 
-plot_graph():
+**plot_graph():**
 Plots the graph.
 If the nodes have a position, the nodes will be placed there.
 Otherwise, they will be placed in a random but elegant manner.
@@ -76,7 +76,7 @@ The method draws the graph using the PlotGraph class
 (An explanation of the methods can be found in the imitation)
 Which has methods that create the graph using the "matplotlib" directory.
 
-Dijkstra():
+**Dijkstra():**
 Algorithm for finding the shortest route with the help of a priority queue
 We will first go through all the nodes in the graph and define their math.inf weight
 Value info -1
