@@ -11,6 +11,8 @@
     each edge has a weight,
     it is possible to have a route from node to another node.
 
+Methods:
+
 __init__():
 Graph builder.
 
