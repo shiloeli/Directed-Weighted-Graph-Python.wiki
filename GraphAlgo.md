@@ -13,10 +13,10 @@
 
 ## Methods:
 
-__init__():
+### __init__():
 Graph builder.
 
-get_graph():
+### get_graph():
 the directed graph on which the algorithm works on.
 
 load_from_json():
