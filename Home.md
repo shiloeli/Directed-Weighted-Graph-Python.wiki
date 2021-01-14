@@ -1,1 +1,2 @@
-Welcome to the Directed-Weighted-Graph-Python wiki!
+## Welcome to the Directed-Weighted-Graph-Python
+This project describes a graph class which consists of a NodeData class that contains id, node location and temporary properties to perform operations, DiGraph class contains a structure that contains the list of nodes and a list of edges, GraphAlgo class which contains DiGraph and performs operations like saving and loading into json, calculating track In the shortest time between 2 nodes using the dijkstra algorithm and graphing using the matplotlib library.
