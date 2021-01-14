@@ -8,8 +8,8 @@ Images to illustrate the graph using the matplotlib library:<br>
 <p align="center">
 <bold>Graph A5 (from "data" folder)</bold><br>
 <img src="http://www.up2me.co.il/imgs/62459841.png" width="500" height="300"><br>
-*Graph circle with 10 nodes and 80 edges*<br>
+Graph circle with 10 nodes and 80 edges<br>
 <img src="http://www.up2me.co.il/imgs/47003978.png" width="500" height="300"><br>
-**Graph random with 100 nodes and 100 edges**<br>
+Graph random with 100 nodes and 100 edges<br>
 <img src="http://www.up2me.co.il/imgs/40829195.png" width="500" height="300">
 </p>
